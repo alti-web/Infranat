@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Test de restauration de sauvegarde : pourquoi et comment | Infranat</title><meta name="description" content="Test de restauration de sauvegarde : pourquoi tester régulièrement, quoi vérifier, à quelle fréquence. Guide pratique pour PME."><style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Segoe UI',system-ui,sans-serif;background:#0a0e1a;color:#c8cdd8;line-height:1.7;max-width:800px;margin:0 auto;padding:40px 24px}h1{font-size:2rem;color:#fff;margin-bottom:16px;line-height:1.3}h2{font-size:1.4rem;color:#6b9fff;margin:32px 0 12px;border-left:3px solid #6b9fff;padding-left:12px}h3{font-size:1.1rem;color:#8bb8ff;margin:20px 0 8px}.intro{font-size:1.1rem;color:#9aa3b8;margin-bottom:32px;border-bottom:1px solid #1a2035;padding-bottom:24px}a{color:#6b9fff;text-decoration:none}a:hover{text-decoration:underline}.cta{display:inline-block;margin-top:32px;padding:12px 28px;background:linear-gradient(135deg,#4f8cff,#6b5ce7);color:#fff;border-radius:8px;font-weight:600;text-decoration:none}.cta:hover{opacity:.9;text-decoration:none}ul,ol{margin:12px 0 12px 20px}li{margin-bottom:6px}.nav-links{margin-top:40px;padding-top:24px;border-top:1px solid #1a2035;display:flex;flex-wrap:wrap;gap:12px}.nav-links a{padding:8px 16px;background:#131825;border:1px solid #1e2a40;border-radius:8px;font-size:.9rem}footer{margin-top:48px;padding-top:24px;border-top:1px solid #1a2035;font-size:.85rem;color:#5a6377;text-align:center}</style></head><body>
+<h1>Test de restauration : la sauvegarde ne vaut rien sans lui</h1>
+<p class="intro">Une sauvegarde qui n'a jamais été testée n'est pas une sauvegarde. 30% des restaurations échouent faute de tests préalables.</p>
+<h2>Pourquoi tester ses sauvegardes</h2>
+<ul>
+<li><strong>Corruption silencieuse</strong> : des fichiers peuvent être illisibles sans que l'alerte se déclenche</li>
+<li><strong>Configuration erronée</strong> : un périmètre incomplet sauvegarde des fichiers mais oublie les bases de données</li>
+<li><strong>Temps de restauration réel</strong> : le <a href="../niveau-3/rto-rpo-definition.html">RTO</a> théorique ne correspond pas toujours à la réalité</li>
+<li><strong>Conformité</strong> : le <a href="../niveau-3/rgpd-securite-donnees.html">RGPD</a> exige de garantir la disponibilité des données</li>
+</ul>
+<h2>Quoi tester</h2>
+<ul>
+<li>Restauration complète d'un serveur (bare metal recovery)</li>
+<li>Restauration granulaire (un fichier, un email, une boîte aux lettres)</li>
+<li>Restauration d'une base de données avec vérification d'intégrité</li>
+<li>Restauration dans un environnement isolé (sandbox)</li>
+</ul>
+<h2>À quelle fréquence</h2>
+<p>Minimum : un test complet par trimestre. Idéal : tests automatisés mensuels avec rapport. Après chaque changement majeur de l'infrastructure, un test supplémentaire s'impose.</p>
+<h2>Notre processus</h2>
+<p>Infranat intègre les tests de restauration dans le contrat d'<a href="../niveau-1/infogerance-informatique.html">infogérance</a>. Chaque mois, nous restaurons un échantillon de données et validons l'intégrité. Rapport détaillé fourni.</p>
+<a href="https://infranat.fr" class="cta">Tester vos sauvegardes</a>
+<div class="nav-links"><a href="../niveau-2/sauvegarde-microsoft-365.html">Sauvegarde M365</a><a href="../niveau-3/regle-sauvegarde-3-2-1.html">Règle 3-2-1</a><a href="../niveau-1/sauvegarde-donnees-entreprise.html">Sauvegarde</a></div>
+<footer>Infranat — Cybersécurité pour PME</footer></body></html>

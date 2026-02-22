@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Sauvegarde immuable : protection ultime contre les ransomwares | Infranat</title><meta name="description" content="Sauvegarde immuable : qu'est-ce que c'est, pourquoi c'est indispensable face aux ransomwares, et comment la mettre en place."><style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Segoe UI',system-ui,sans-serif;background:#0a0e1a;color:#c8cdd8;line-height:1.7;max-width:800px;margin:0 auto;padding:40px 24px}h1{font-size:2rem;color:#fff;margin-bottom:16px;line-height:1.3}h2{font-size:1.4rem;color:#6b9fff;margin:32px 0 12px;border-left:3px solid #6b9fff;padding-left:12px}h3{font-size:1.1rem;color:#8bb8ff;margin:20px 0 8px}.intro{font-size:1.1rem;color:#9aa3b8;margin-bottom:32px;border-bottom:1px solid #1a2035;padding-bottom:24px}a{color:#6b9fff;text-decoration:none}a:hover{text-decoration:underline}.cta{display:inline-block;margin-top:32px;padding:12px 28px;background:linear-gradient(135deg,#4f8cff,#6b5ce7);color:#fff;border-radius:8px;font-weight:600;text-decoration:none}.cta:hover{opacity:.9;text-decoration:none}ul,ol{margin:12px 0 12px 20px}li{margin-bottom:6px}.nav-links{margin-top:40px;padding-top:24px;border-top:1px solid #1a2035;display:flex;flex-wrap:wrap;gap:12px}.nav-links a{padding:8px 16px;background:#131825;border:1px solid #1e2a40;border-radius:8px;font-size:.9rem}footer{margin-top:48px;padding-top:24px;border-top:1px solid #1a2035;font-size:.85rem;color:#5a6377;text-align:center}</style></head><body>
+<h1>Sauvegarde immuable : le dernier rempart</h1>
+<p class="intro">Les ransomwares modernes ciblent aussi les sauvegardes. La sauvegarde immuable ne peut être ni modifiée, ni supprimée, ni chiffrée — même par un administrateur compromis.</p>
+<h2>Pourquoi les sauvegardes classiques ne suffisent plus</h2>
+<p>Les attaquants savent que vous restaurerez depuis vos sauvegardes. Leur première cible : supprimer ou chiffrer vos copies de secours avant de lancer le <a href="../niveau-2/protection-ransomware.html">ransomware</a> sur la production.</p>
+<h2>Comment fonctionne l'immuabilité</h2>
+<ul>
+<li><strong>WORM</strong> (Write Once Read Many) : les données sont écrites une fois et verrouillées pendant une période définie</li>
+<li><strong>Pas de suppression possible</strong> : même un compte admin ne peut pas effacer les sauvegardes avant expiration</li>
+<li><strong>Versioning</strong> : chaque sauvegarde est une version indépendante, jamais écrasée</li>
+</ul>
+<h2>Les technologies disponibles</h2>
+<ul>
+<li><strong>Object Lock S3</strong> : verrouillage natif sur stockage objet compatible</li>
+<li><strong>Veeam Hardened Repository</strong> : dépôt Linux durci avec immuabilité</li>
+<li><strong>Bandes LTO</strong> : support physique déconnecté (air gap naturel)</li>
+</ul>
+<h2>Intégration avec la règle 3-2-1</h2>
+<p>La sauvegarde immuable s'intègre dans la <a href="../niveau-3/regle-sauvegarde-3-2-1.html">règle 3-2-1-1-0</a> comme la copie inaltérable. Couplée à des <a href="../niveau-3/test-restauration-sauvegarde.html">tests de restauration</a> réguliers, elle garantit une reprise fiable.</p>
+<a href="https://infranat.fr" class="cta">Mettre en place l'immuabilité</a>
+<div class="nav-links"><a href="../niveau-2/sauvegarde-externalisee.html">Sauvegarde externalisée</a><a href="../niveau-3/ransomware-sauvegarde-protection.html">Ransomware et sauvegarde</a><a href="../niveau-1/sauvegarde-donnees-entreprise.html">Sauvegarde</a></div>
+<footer>Infranat — Cybersécurité pour PME</footer></body></html>

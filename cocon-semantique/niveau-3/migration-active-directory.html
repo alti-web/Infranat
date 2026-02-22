@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Migration Active Directory : guide complet | Infranat</title><meta name="description" content="Migration Active Directory : mise à niveau, consolidation de domaines, passage à Azure AD. Méthodologie pour PME."><style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Segoe UI',system-ui,sans-serif;background:#0a0e1a;color:#c8cdd8;line-height:1.7;max-width:800px;margin:0 auto;padding:40px 24px}h1{font-size:2rem;color:#fff;margin-bottom:16px;line-height:1.3}h2{font-size:1.4rem;color:#6b9fff;margin:32px 0 12px;border-left:3px solid #6b9fff;padding-left:12px}h3{font-size:1.1rem;color:#8bb8ff;margin:20px 0 8px}.intro{font-size:1.1rem;color:#9aa3b8;margin-bottom:32px;border-bottom:1px solid #1a2035;padding-bottom:24px}a{color:#6b9fff;text-decoration:none}a:hover{text-decoration:underline}.cta{display:inline-block;margin-top:32px;padding:12px 28px;background:linear-gradient(135deg,#4f8cff,#6b5ce7);color:#fff;border-radius:8px;font-weight:600;text-decoration:none}.cta:hover{opacity:.9;text-decoration:none}ul,ol{margin:12px 0 12px 20px}li{margin-bottom:6px}.nav-links{margin-top:40px;padding-top:24px;border-top:1px solid #1a2035;display:flex;flex-wrap:wrap;gap:12px}.nav-links a{padding:8px 16px;background:#131825;border:1px solid #1e2a40;border-radius:8px;font-size:.9rem}footer{margin-top:48px;padding-top:24px;border-top:1px solid #1a2035;font-size:.85rem;color:#5a6377;text-align:center}</style></head><body>
+<h1>Migration Active Directory : étapes et bonnes pratiques</h1>
+<p class="intro">L'Active Directory est le cœur de votre système d'information Windows. Sa migration nécessite une préparation minutieuse pour éviter de bloquer l'ensemble des utilisateurs.</p>
+<h2>Les scénarios courants</h2>
+<ul>
+<li><strong>Mise à niveau</strong> : passer de Windows Server 2012/2016 à Server 2022</li>
+<li><strong>Consolidation</strong> : fusionner plusieurs domaines après un rachat</li>
+<li><strong>Hybride</strong> : synchroniser l'AD on-premise avec Azure AD (Entra ID)</li>
+<li><strong>Full cloud</strong> : abandonner l'AD local pour Azure AD uniquement</li>
+</ul>
+<h2>Les étapes critiques</h2>
+<ol>
+<li><strong>Audit de l'AD existant</strong> : utilisateurs, groupes, GPO, scripts de connexion, applications liées</li>
+<li><strong>Nettoyage</strong> : supprimer les comptes obsolètes, rationaliser les GPO</li>
+<li><strong>Préparation du nouvel environnement</strong> : installation du DC, réplication initiale</li>
+<li><strong>Migration des rôles FSMO</strong> : transfert progressif des rôles maître</li>
+<li><strong>Décommissionnement</strong> : retrait de l'ancien contrôleur de domaine après validation</li>
+</ol>
+<h2>Les points de vigilance</h2>
+<ul>
+<li>Les applications métier liées à l'AD (ERP, CRM) doivent être testées avant et après</li>
+<li>Les imprimantes réseau avec authentification AD</li>
+<li>Les scripts de connexion et GPO spécifiques</li>
+<li>La <a href="../niveau-3/politique-mots-de-passe-entreprise.html">politique de mots de passe</a> à maintenir</li>
+</ul>
+<a href="https://infranat.fr" class="cta">Migrer votre Active Directory</a>
+<div class="nav-links"><a href="../niveau-2/migration-serveur.html">Migration serveur</a><a href="../niveau-3/migration-messagerie-entreprise.html">Migration messagerie</a><a href="../niveau-1/migration-informatique-entreprise.html">Migration IT</a></div>
+<footer>Infranat — Cybersécurité pour PME</footer></body></html>
