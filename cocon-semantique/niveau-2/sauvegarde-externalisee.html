@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sauvegarde externalisée pour PME : protection hors site de vos données | Infranat</title>
+<meta name="description" content="Sauvegarde externalisée en datacenter français pour PME. Protection hors site, chiffrement, rétention longue durée. Infranat sécurise vos données à Lyon, Paris, Marseille.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Segoe UI',system-ui,sans-serif;background:#0a0e1a;color:#c8cdd8;line-height:1.7;max-width:800px;margin:0 auto;padding:40px 24px}h1{font-size:2rem;color:#fff;margin-bottom:16px;line-height:1.3}h2{font-size:1.4rem;color:#6b9fff;margin:32px 0 12px;border-left:3px solid #6b9fff;padding-left:12px}h3{font-size:1.1rem;color:#8bb8ff;margin:20px 0 8px}.intro{font-size:1.1rem;color:#9aa3b8;margin-bottom:32px;border-bottom:1px solid #1a2035;padding-bottom:24px}a{color:#6b9fff;text-decoration:none}a:hover{text-decoration:underline}.cta{display:inline-block;margin-top:32px;padding:12px 28px;background:linear-gradient(135deg,#4f8cff,#6b5ce7);color:#fff;border-radius:8px;font-weight:600;text-decoration:none}.cta:hover{opacity:.9;text-decoration:none}.breadcrumb{font-size:.85rem;color:#5a6377;margin-bottom:24px}.breadcrumb a{color:#5a6377}.tags{margin-top:24px;display:flex;gap:8px;flex-wrap:wrap}.tag{padding:4px 12px;background:#131825;border:1px solid #1e2a40;border-radius:20px;font-size:.8rem;color:#6b9fff}ul,ol{margin:12px 0 12px 20px}li{margin-bottom:6px}.nav-links{margin-top:40px;padding-top:24px;border-top:1px solid #1a2035;display:flex;flex-wrap:wrap;gap:12px}.nav-links a{padding:8px 16px;background:#131825;border:1px solid #1e2a40;border-radius:8px;font-size:.9rem}footer{margin-top:48px;padding-top:24px;border-top:1px solid #1a2035;font-size:.85rem;color:#5a6377;text-align:center}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Sauvegarde externalisée pour PME : protection hors site de vos données","author":{"@type":"Organization","name":"Infranat"},"publisher":{"@type":"Organization","name":"Infranat","url":"https://infranat.fr"}}
+</script>
+</head>
+<body>
+<div class="breadcrumb"><a href="https://infranat.fr">Infranat</a> &rsaquo; <a href="../niveau-1/sauvegarde-donnees-entreprise.html">Sauvegarde entreprise</a> &rsaquo; Sauvegarde externalisée</div>
+
+<h1>Sauvegarde externalisée : protéger vos données hors de vos locaux</h1>
+
+<p class="intro">Une sauvegarde locale ne protège pas contre un incendie, une inondation ou un cambriolage. La sauvegarde externalisée duplique vos données critiques dans un datacenter distant, chiffrées et accessibles uniquement par votre entreprise. C'est le pilier de la <a href="../niveau-3/regle-sauvegarde-3-2-1.html">règle 3-2-1</a>.</p>
+
+<h2>Fonctionnement de la sauvegarde externalisée</h2>
+
+<p>Un agent logiciel installé sur vos serveurs et postes de travail identifie les fichiers modifiés, les compresse, les chiffre en AES-256, puis les transfère vers un datacenter distant via un tunnel sécurisé. Le processus est automatique, planifié hors heures de bureau pour ne pas impacter la bande passante.</p>
+
+<h3>Sauvegarde incrémentale vs complète</h3>
+<p>La sauvegarde complète initiale transfère l'intégralité des données (souvent réalisée via disque physique pour les volumes importants). Les sauvegardes suivantes sont incrémentales : seuls les blocs modifiés sont transmis. Un volume de 500 Go avec 2 % de modifications quotidiennes génère un transfert de 10 Go/jour.</p>
+
+<h3>Rétention et versioning</h3>
+<p>Infranat applique une politique de rétention GFS (Grandfather-Father-Son) :</p>
+<ul>
+<li>Sauvegardes quotidiennes conservées 30 jours</li>
+<li>Sauvegardes hebdomadaires conservées 12 semaines</li>
+<li>Sauvegardes mensuelles conservées 12 mois</li>
+<li>Sauvegardes annuelles conservées selon les obligations légales</li>
+</ul>
+
+<h2>Cloud vs datacenter dédié</h2>
+
+<p>Le débat <a href="../niveau-3/sauvegarde-cloud-vs-locale.html">sauvegarde cloud vs locale</a> concerne aussi l'externalisation. Les options :</p>
+<ul>
+<li><strong>Cloud public (Azure Blob, AWS S3)</strong> — coût au Go stocké, scalabilité illimitée, mais soumis au <a href="../niveau-3/cloud-act-risques-entreprise.html">Cloud Act</a></li>
+<li><strong>Datacenter français privé</strong> — <a href="../niveau-3/hebergement-donnees-france.html">hébergement souverain</a>, conformité RGPD garantie, support de proximité</li>
+<li><strong>Réplication inter-sites</strong> — entre deux sites de l'entreprise, limité à la protection géographique</li>
+</ul>
+
+<p>Infranat utilise des datacenters certifiés en France pour garantir la <a href="../niveau-3/souverainete-donnees-cloud.html">souveraineté des données</a> de ses clients.</p>
+
+<h2>Sécurité de la sauvegarde externalisée</h2>
+
+<p>La sauvegarde externalisée est une cible de choix pour les attaquants. Un ransomware qui compromet également les sauvegardes rend la restauration impossible. Les mesures de protection :</p>
+<ul>
+<li><strong><a href="../niveau-3/sauvegarde-immuable.html">Sauvegardes immuables</a></strong> — impossibles à modifier ou supprimer pendant la période de rétention</li>
+<li><strong>Chiffrement de bout en bout</strong> — la clé de chiffrement reste chez le client, jamais chez le prestataire</li>
+<li><strong>Authentification renforcée</strong> — accès aux sauvegardes protégé par MFA</li>
+<li><strong>Réseau séparé</strong> — les flux de sauvegarde ne transitent pas par le même réseau que la production</li>
+</ul>
+
+<p>La <a href="../niveau-3/ransomware-sauvegarde-protection.html">protection des sauvegardes contre les ransomwares</a> est un élément clé de toute stratégie de sauvegarde externalisée.</p>
+
+<h2>Tarification</h2>
+
+<p>Le coût d'une sauvegarde externalisée dépend du volume de données et de la rétention :</p>
+<ul>
+<li><strong>100 Go</strong> — à partir de 50 €/mois</li>
+<li><strong>500 Go</strong> — à partir de 150 €/mois</li>
+<li><strong>1 To</strong> — à partir de 250 €/mois</li>
+<li><strong>5 To et plus</strong> — tarification dégressive sur devis</li>
+</ul>
+
+<p>Ce tarif inclut le logiciel de sauvegarde, le stockage en datacenter, le monitoring et les <a href="../niveau-3/test-restauration-sauvegarde.html">tests de restauration</a> trimestriels. Le <a href="../niveau-2/plan-reprise-activite.html">plan de reprise d'activité</a> s'appuie directement sur cette infrastructure de sauvegarde externalisée.</p>
+
+<a href="https://infranat.fr" class="cta">Externaliser vos sauvegardes avec Infranat</a>
+
+<div class="tags">
+<span class="tag">sauvegarde externalisée</span>
+<span class="tag">datacenter France</span>
+<span class="tag">chiffrement</span>
+<span class="tag">PME</span>
+<span class="tag">hors site</span>
+</div>
+
+<div class="nav-links">
+<a href="../niveau-1/sauvegarde-donnees-entreprise.html">Sauvegarde entreprise</a>
+<a href="../niveau-3/sauvegarde-cloud-vs-locale.html">Cloud vs locale</a>
+<a href="../niveau-3/sauvegarde-immuable.html">Sauvegarde immuable</a>
+<a href="../niveau-3/regle-sauvegarde-3-2-1.html">Règle 3-2-1</a>
+</div>
+
+<footer>&copy; 2025 Infranat — Infogérance informatique pour PME — Lyon, Paris, Marseille</footer>
+</body>
+</html>

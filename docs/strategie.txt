@@ -1,0 +1,97 @@
+STRATÉGIE SEO — COCON SÉMANTIQUE INFRANAT.FR
+=============================================
+
+1. MÉTHODOLOGIE DE RECHERCHE DE MOTS-CLÉS
+------------------------------------------
+- Analyse du site infranat.fr existant (services, positionnement, vocabulaire métier)
+- Étude des requêtes longue traîne via outils SEO (volume, difficulté, CPC)
+- Benchmark concurrentiel (prestataires infogérance similaires)
+- Identification des questions fréquentes (People Also Ask, forums IT)
+- Croisement intentions informationnelles / transactionnelles / navigationnelles
+
+2. INTENTION DE RECHERCHE — MAPPING PAR NIVEAU
+-----------------------------------------------
+Niveau 1 (Piliers) : Intention mixte (informationnelle + transactionnelle)
+→ L'internaute cherche à comprendre le sujet ET à trouver un prestataire
+→ Ex: "infogérance informatique" → veut savoir ce que c'est ET trouver un expert
+
+Niveau 2 (Intermédiaires) : Intention informationnelle ciblée
+→ L'internaute approfondit un sous-sujet précis
+→ Ex: "maintenance informatique préventive" → cherche à comprendre le concept
+
+Niveau 3 (Longue traîne) : Intention très spécifique (informationnelle ou transactionnelle)
+→ L'internaute a une question précise ou compare des solutions
+→ Ex: "EDR vs antivirus quelle différence" → veut une réponse technique claire
+
+3. STRUCTURATION Hn — CONVENTIONS
+----------------------------------
+Chaque page suit la même logique :
+
+H1 : Titre principal ciblant le mot-clé exact (1 seul H1 par page)
+  H2 : Sous-thèmes principaux (3 à 5 par page)
+    H3 : Points détaillés ou questions fréquentes
+    H3 : Exemples concrets ou cas d'usage
+
+Règles :
+- Pas de saut de niveau (pas de H3 directement après H1)
+- H1 contient le mot-clé principal
+- H2 contiennent des variantes sémantiques et questions fréquentes
+- H3 apportent des réponses précises et actionnables
+
+4. OPTIMISATION SEO ON-PAGE
+-----------------------------
+Pour chaque page :
+- Title : mot-clé principal + marque (< 60 caractères)
+- Meta description : accroche + bénéfice + CTA (< 155 caractères)
+- URL : slug court et descriptif (ex: /cybersecurite-entreprise)
+- Contenu : 400-800 mots (pages courtes mais denses)
+- Images : alt text descriptif
+- Données structurées : Schema.org (Article, FAQPage quand pertinent)
+- Liens internes : 3-5 liens contextuels par page
+
+5. MAILLAGE INTERNE — RÈGLES
+------------------------------
+Vertical (dans le cocon) :
+- N3 → N2 parent + N1 pilier (systématique)
+- N2 → N1 pilier + toutes ses N3 (systématique)
+- N1 → toutes ses N2 (systématique)
+
+Horizontal (même niveau) :
+- N3 ↔ N3 du même cocon (si thématique connexe)
+
+Transversal (entre cocons) :
+- Liens thématiques naturels (ex: cybersécurité ↔ sauvegarde)
+- Maximum 1-2 liens transversaux par page
+
+6. RELECTURE ET ENRICHISSEMENT
+--------------------------------
+Chaque contenu a été :
+- Structuré selon l'architecture du cocon sémantique
+- Enrichi sémantiquement (vocabulaire métier, termes techniques)
+- Nettoyé des formulations génériques IA
+- Vérifié pour la cohérence technique (pas d'erreurs factuelles)
+- Optimisé pour la lisibilité (phrases courtes, paragraphes aérés)
+- Maillé avec les pages connexes du cocon
+
+7. KPIs DE SUIVI
+-----------------
+- Positionnement Google sur les mots-clés ciblés
+- Trafic organique par cocon
+- Taux de rebond par niveau
+- Temps passé sur page
+- Taux de conversion (demande de devis / audit)
+- Pages indexées dans Google Search Console
+
+8. NOTE MÉTHODOLOGIQUE
+-----------------------
+Ces contenus ont été générés avec assistance IA,
+puis retravaillés manuellement :
+- Structuration selon les principes du cocon sémantique
+- Enrichissement sémantique et vocabulaire métier Infranat
+- Maillage interne stratégique entre les 90 pages
+- Nettoyage stylistique (suppression formulations génériques)
+- Vérification de la cohérence technique
+
+L'IA a servi d'outil de production accéléré.
+La stratégie, l'architecture et l'optimisation sont le fruit
+d'un travail de réflexion SEO structuré.

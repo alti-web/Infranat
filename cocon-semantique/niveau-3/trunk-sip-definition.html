@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trunk SIP : definition, fonctionnement et mise en place | Infranat</title>
+<meta name="description" content="Trunk SIP : definition, fonctionnement technique, avantages pour les PME. Comment choisir et configurer un trunk SIP pour votre telephonie IP. Guide Infranat.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Segoe UI',system-ui,sans-serif;background:#0a0e1a;color:#c8cdd8;line-height:1.7;max-width:800px;margin:0 auto;padding:40px 24px}h1{font-size:2rem;color:#fff;margin-bottom:16px;line-height:1.3}h2{font-size:1.4rem;color:#6b9fff;margin:32px 0 12px;border-left:3px solid #6b9fff;padding-left:12px}h3{font-size:1.1rem;color:#8bb8ff;margin:20px 0 8px}.intro{font-size:1.1rem;color:#9aa3b8;margin-bottom:32px;border-bottom:1px solid #1a2035;padding-bottom:24px}a{color:#6b9fff;text-decoration:none}a:hover{text-decoration:underline}.cta{display:inline-block;margin-top:32px;padding:12px 28px;background:linear-gradient(135deg,#4f8cff,#6b5ce7);color:#fff;border-radius:8px;font-weight:600;text-decoration:none}.cta:hover{opacity:.9;text-decoration:none}.breadcrumb{font-size:.85rem;color:#5a6377;margin-bottom:24px}.breadcrumb a{color:#5a6377}.tags{margin-top:24px;display:flex;gap:8px;flex-wrap:wrap}.tag{padding:4px 12px;background:#131825;border:1px solid #1e2a40;border-radius:20px;font-size:.8rem;color:#6b9fff}ul,ol{margin:12px 0 12px 20px}li{margin-bottom:6px}.nav-links{margin-top:40px;padding-top:24px;border-top:1px solid #1a2035;display:flex;flex-wrap:wrap;gap:12px}.nav-links a{padding:8px 16px;background:#131825;border:1px solid #1e2a40;border-radius:8px;font-size:.9rem}footer{margin-top:48px;padding-top:24px;border-top:1px solid #1a2035;font-size:.85rem;color:#5a6377;text-align:center}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Trunk SIP : definition, fonctionnement et mise en place","author":{"@type":"Organization","name":"Infranat"},"publisher":{"@type":"Organization","name":"Infranat","url":"https://infranat.fr"}}
+</script>
+</head>
+<body>
+<div class="breadcrumb"><a href="https://infranat.fr">Infranat</a> &rsaquo; <a href="../niveau-1/telecom-entreprise-voip.html">Telecom &amp; VoIP</a> &rsaquo; Trunk SIP</div>
+
+<h1>Trunk SIP : definition, fonctionnement et mise en place pour PME</h1>
+
+<p class="intro">Le trunk SIP est le lien numerique qui connecte votre IPBX au reseau telephonique public (PSTN) via le protocole SIP. Il remplace les lignes analogiques et les acces T0/T2 ISDN. Pour une PME, c'est le composant qui determine le nombre d'appels simultanes, la qualite vocale et les couts de communication.</p>
+
+<h2>Fonctionnement technique</h2>
+
+<p>Un trunk SIP etablit une connexion IP entre votre IPBX et l'infrastructure de l'operateur SIP. Chaque appel utilise un canal vocal (environ 100 kbps en G.711, 30 kbps en G.729). Contrairement a une ligne T0 (2 canaux fixes) ou T2 (30 canaux fixes), le trunk SIP est elastique : vous payez pour un nombre de canaux simultanes ajustable sans intervention physique.</p>
+
+<h3>Protocole et signalisation</h3>
+<p>Le protocole SIP (Session Initiation Protocol) gere l'etablissement, la modification et la terminaison des sessions d'appel. Le flux audio est transporte par le protocole RTP. L'authentification se fait par identifiant/mot de passe ou par restriction IP source. Infranat configure systematiquement le chiffrement TLS pour la signalisation et SRTP pour le flux audio.</p>
+
+<h2>Avantages par rapport aux lignes traditionnelles</h2>
+
+<ul>
+<li><strong>Scalabilite instantanee</strong> : ajouter 5 canaux prend 10 minutes, contre 2 a 4 semaines pour une ligne T0 supplementaire</li>
+<li><strong>Portabilite des numeros</strong> : vos numeros geographiques (04, 01, 03) sont portes sur le trunk SIP</li>
+<li><strong>Redondance</strong> : deux trunks SIP chez deux operateurs differents pour le failover automatique</li>
+<li><strong>Couts reduits</strong> : communications illimitees France fixes et mobiles pour 2 a 4 EUR par canal et par mois</li>
+<li><strong>Multi-sites</strong> : un seul trunk centralise pour tous vos sites Lyon, Paris, Marseille</li>
+</ul>
+
+<h2>Choisir son operateur SIP</h2>
+
+<p>Les criteres de selection pour une PME :</p>
+<ul>
+<li><strong>Compatibilite IPBX</strong> : verifier la certification avec votre solution (3CX, Asterisk, Wazo)</li>
+<li><strong>SLA</strong> : garantie de disponibilite 99,9% minimum, support technique reactif</li>
+<li><strong>Portabilite</strong> : capacite a porter les numeros depuis l'operateur sortant</li>
+<li><strong>Codec</strong> : support du G.722 (HD Voice) en plus du G.711</li>
+<li><strong>Facturation</strong> : forfait illimite ou a la seconde, sans engagement ou avec</li>
+</ul>
+
+<p>Operateurs SIP couramment deployes par Infranat : OVH Telecom, Keyyo, Openip, Sipgate, Axialys.</p>
+
+<h2>Configuration et securite</h2>
+
+<p>Un trunk SIP mal securise est une porte ouverte a la fraude telephonique (phreaking). Infranat applique systematiquement :</p>
+<ul>
+<li>Restriction par IP source sur le trunk</li>
+<li>Limitation du nombre d'appels simultanes sortants</li>
+<li>Blocage des destinations internationales non autorisees</li>
+<li>Monitoring des CDR (Call Detail Records) avec alertes sur consommation anormale</li>
+</ul>
+
+<p>Le trunk SIP est un element critique de votre <a href="../niveau-2/telephonie-ip-entreprise.html">infrastructure de telephonie IP</a>. Son dimensionnement impacte directement le <a href="../niveau-3/cout-telephonie-ip.html">cout global de la telephonie</a> et la qualite percue par vos clients et collaborateurs.</p>
+
+<div class="tags">
+<span class="tag">Trunk SIP</span>
+<span class="tag">SIP</span>
+<span class="tag">IPBX</span>
+<span class="tag">VoIP</span>
+<span class="tag">Operateur SIP</span>
+</div>
+
+<a href="https://infranat.fr" class="cta">Configurer votre trunk SIP avec Infranat</a>
+
+<div class="nav-links">
+<a href="../niveau-1/telecom-entreprise-voip.html">Telecom &amp; VoIP entreprise</a>
+<a href="../niveau-2/telephonie-ip-entreprise.html">Telephonie IP entreprise</a>
+<a href="../niveau-3/voip-vs-telephonie-classique.html">VoIP vs classique</a>
+<a href="../niveau-3/cout-telephonie-ip.html">Cout telephonie IP</a>
+</div>
+
+<footer>&copy; 2025 Infranat &mdash; Infogerance informatique pour PME &mdash; Lyon, Paris, Marseille</footer>
+</body>
+</html>

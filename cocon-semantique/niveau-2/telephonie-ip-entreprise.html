@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telephonie IP entreprise : deploiement et gestion pour PME | Infranat</title>
+<meta name="description" content="Deploiement de telephonie IP pour PME. IPBX, postes SIP, softphones, QoS reseau. Infranat installe et maintient votre solution VoIP a Lyon, Paris, Marseille.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Segoe UI',system-ui,sans-serif;background:#0a0e1a;color:#c8cdd8;line-height:1.7;max-width:800px;margin:0 auto;padding:40px 24px}h1{font-size:2rem;color:#fff;margin-bottom:16px;line-height:1.3}h2{font-size:1.4rem;color:#6b9fff;margin:32px 0 12px;border-left:3px solid #6b9fff;padding-left:12px}h3{font-size:1.1rem;color:#8bb8ff;margin:20px 0 8px}.intro{font-size:1.1rem;color:#9aa3b8;margin-bottom:32px;border-bottom:1px solid #1a2035;padding-bottom:24px}a{color:#6b9fff;text-decoration:none}a:hover{text-decoration:underline}.cta{display:inline-block;margin-top:32px;padding:12px 28px;background:linear-gradient(135deg,#4f8cff,#6b5ce7);color:#fff;border-radius:8px;font-weight:600;text-decoration:none}.cta:hover{opacity:.9;text-decoration:none}.breadcrumb{font-size:.85rem;color:#5a6377;margin-bottom:24px}.breadcrumb a{color:#5a6377}.tags{margin-top:24px;display:flex;gap:8px;flex-wrap:wrap}.tag{padding:4px 12px;background:#131825;border:1px solid #1e2a40;border-radius:20px;font-size:.8rem;color:#6b9fff}ul,ol{margin:12px 0 12px 20px}li{margin-bottom:6px}.nav-links{margin-top:40px;padding-top:24px;border-top:1px solid #1a2035;display:flex;flex-wrap:wrap;gap:12px}.nav-links a{padding:8px 16px;background:#131825;border:1px solid #1e2a40;border-radius:8px;font-size:.9rem}footer{margin-top:48px;padding-top:24px;border-top:1px solid #1a2035;font-size:.85rem;color:#5a6377;text-align:center}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Telephonie IP entreprise : deploiement et gestion pour PME","author":{"@type":"Organization","name":"Infranat"},"publisher":{"@type":"Organization","name":"Infranat","url":"https://infranat.fr"}}
+</script>
+</head>
+<body>
+<div class="breadcrumb"><a href="https://infranat.fr">Infranat</a> &rsaquo; <a href="../niveau-1/telecom-entreprise-voip.html">Telecom &amp; VoIP</a> &rsaquo; Telephonie IP entreprise</div>
+
+<h1>Telephonie IP entreprise : deploiement, configuration et maintenance</h1>
+
+<p class="intro">La telephonie IP remplace les systemes PABX/ISDN par une solution logicielle transportee sur votre reseau IP. Pour une PME, cela signifie moins de materiel dedie, des fonctionnalites avancees et une reduction des couts d'exploitation de 25 a 50%. Encore faut-il que le deploiement soit correctement dimensionne.</p>
+
+<h2>Architecture d'une solution de telephonie IP</h2>
+
+<p>Une installation VoIP professionnelle repose sur trois composants essentiels :</p>
+<ul>
+<li><strong>IPBX</strong> (physique ou virtualise) : le serveur de telephonie qui gere les appels, les files d'attente, les SVI et le routage. Solutions courantes : 3CX, Asterisk, Wazo, FreePBX.</li>
+<li><strong>Trunk SIP</strong> : le lien vers l'operateur pour les appels entrants et sortants. Un <a href="../niveau-3/trunk-sip-definition.html">trunk SIP correctement configure</a> garantit la portabilite de vos numeros et la redondance.</li>
+<li><strong>Postes et terminaux</strong> : postes SIP de bureau (Yealink, Snom, Grandstream), softphones sur PC, applications mobiles. Le choix depend du profil utilisateur.</li>
+</ul>
+
+<h2>Prerequis reseau : la QoS avant tout</h2>
+
+<p>La voix sur IP est sensible a la latence (moins de 150 ms aller-retour), au jitter et a la perte de paquets. Un deploiement sans preparation reseau aboutit a des conversations hachees et des appels coupes. Infranat configure systematiquement :</p>
+<ul>
+<li>Un VLAN dedie a la voix, separe du trafic data</li>
+<li>Des regles QoS (DSCP EF/AF) sur les switches et le routeur</li>
+<li>Un dimensionnement bande passante adapte : 100 kbps par appel simultane en codec G.711</li>
+</ul>
+
+<p>Pour les sites raccordes en <a href="../niveau-2/fibre-pro-entreprise.html">fibre professionnelle</a>, le debit symetrique garanti elimine la plupart des problemes de qualite. Sur un lien FTTH grand public, la priorisation voix reste indispensable.</p>
+
+<h2>IPBX heberge ou on-premise</h2>
+
+<h3>IPBX on-premise</h3>
+<p>Installe sur un serveur local ou une VM dans votre datacenter. Controle total, pas de dependance cloud. Adapte aux entreprises avec une equipe IT interne ou un contrat d'infogerance. Infranat deploie et supervise l'IPBX comme tout autre serveur critique.</p>
+
+<h3>IPBX cloud (UCaaS)</h3>
+<p>Heberge chez l'operateur ou en datacenter tiers. Pas de materiel a maintenir. Facturation par utilisateur et par mois. Le <a href="../niveau-3/cout-telephonie-ip.html">modele de cout</a> convient aux structures de moins de 30 postes ou aux entreprises multi-sites souhaitant centraliser la gestion.</p>
+
+<h2>Fonctionnalites metier</h2>
+
+<p>Au-dela de la simple emission/reception d'appels, la telephonie IP apporte des fonctionnalites autrefois reservees aux grands comptes :</p>
+<ul>
+<li>SVI (Serveur Vocal Interactif) avec menus personnalises</li>
+<li>Files d'attente avec annonces et statistiques d'appels</li>
+<li>Enregistrement des conversations (conformite, formation)</li>
+<li>Click-to-call depuis le CRM ou l'ERP</li>
+<li>Renvoi intelligent sur mobile en cas d'absence</li>
+<li>Integration avec <a href="../niveau-3/teams-telephonie-integration.html">Microsoft Teams</a></li>
+</ul>
+
+<p>Le <a href="../niveau-3/standard-telephonique-virtuel.html">standard telephonique virtuel</a> centralise l'ensemble de ces fonctions dans une interface web d'administration.</p>
+
+<h2>Migration depuis un systeme classique</h2>
+
+<p>Le passage de la telephonie traditionnelle a l'IP se planifie en 4 a 8 semaines pour une PME de 50 postes. Le comparatif <a href="../niveau-3/voip-vs-telephonie-classique.html">VoIP vs telephonie classique</a> justifie le projet aupres de la direction. Infranat gere la portabilite des numeros, la configuration des postes et la formation des utilisateurs.</p>
+
+<div class="tags">
+<span class="tag">Telephonie IP</span>
+<span class="tag">IPBX</span>
+<span class="tag">VoIP</span>
+<span class="tag">QoS</span>
+<span class="tag">SIP</span>
+</div>
+
+<a href="https://infranat.fr" class="cta">Deployer la telephonie IP avec Infranat</a>
+
+<div class="nav-links">
+<a href="../niveau-1/telecom-entreprise-voip.html">Telecom &amp; VoIP entreprise</a>
+<a href="../niveau-3/trunk-sip-definition.html">Trunk SIP : definition</a>
+<a href="../niveau-3/cout-telephonie-ip.html">Cout telephonie IP</a>
+<a href="../niveau-3/voip-vs-telephonie-classique.html">VoIP vs classique</a>
+<a href="../niveau-3/standard-telephonique-virtuel.html">Standard virtuel</a>
+</div>
+
+<footer>&copy; 2025 Infranat &mdash; Infogerance informatique pour PME &mdash; Lyon, Paris, Marseille</footer>
+</body>
+</html>

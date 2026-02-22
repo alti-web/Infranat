@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cloud privé vs cloud public : comparatif pour PME | Infranat</title>
+<meta name="description" content="Cloud privé ou cloud public pour votre PME ? Comparatif coûts, sécurité, performances, souveraineté. Guide pour choisir la bonne architecture cloud.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Segoe UI',system-ui,sans-serif;background:#0a0e1a;color:#c8cdd8;line-height:1.7;max-width:800px;margin:0 auto;padding:40px 24px}h1{font-size:2rem;color:#fff;margin-bottom:16px;line-height:1.3}h2{font-size:1.4rem;color:#6b9fff;margin:32px 0 12px;border-left:3px solid #6b9fff;padding-left:12px}h3{font-size:1.1rem;color:#8bb8ff;margin:20px 0 8px}.intro{font-size:1.1rem;color:#9aa3b8;margin-bottom:32px;border-bottom:1px solid #1a2035;padding-bottom:24px}a{color:#6b9fff;text-decoration:none}a:hover{text-decoration:underline}.cta{display:inline-block;margin-top:32px;padding:12px 28px;background:linear-gradient(135deg,#4f8cff,#6b5ce7);color:#fff;border-radius:8px;font-weight:600;text-decoration:none}.cta:hover{opacity:.9;text-decoration:none}.breadcrumb{font-size:.85rem;color:#5a6377;margin-bottom:24px}.breadcrumb a{color:#5a6377}.tags{margin-top:24px;display:flex;gap:8px;flex-wrap:wrap}.tag{padding:4px 12px;background:#131825;border:1px solid #1e2a40;border-radius:20px;font-size:.8rem;color:#6b9fff}ul,ol{margin:12px 0 12px 20px}li{margin-bottom:6px}.nav-links{margin-top:40px;padding-top:24px;border-top:1px solid #1a2035;display:flex;flex-wrap:wrap;gap:12px}.nav-links a{padding:8px 16px;background:#131825;border:1px solid #1e2a40;border-radius:8px;font-size:.9rem}footer{margin-top:48px;padding-top:24px;border-top:1px solid #1a2035;font-size:.85rem;color:#5a6377;text-align:center}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Cloud privé vs cloud public : comparatif pour PME","author":{"@type":"Organization","name":"Infranat"},"publisher":{"@type":"Organization","name":"Infranat","url":"https://infranat.fr"}}
+</script>
+</head>
+<body>
+<div class="breadcrumb"><a href="https://infranat.fr">Infranat</a> &rsaquo; <a href="../niveau-1/cloud-entreprise.html">Cloud entreprise</a> &rsaquo; Cloud privé vs public</div>
+
+<h1>Cloud privé vs cloud public : quel modèle pour votre PME</h1>
+
+<p class="intro">Cloud public Azure, AWS, GCP. Cloud privé chez un hébergeur français. Cloud hybride combinant les deux. Le choix dépend de trois critères : le budget, les exigences de sécurité et les contraintes réglementaires. Chaque modèle a ses forces.</p>
+
+<h2>Cloud public : scalabilité et coût à l'usage</h2>
+
+<p>Le cloud public mutualise l'infrastructure entre des milliers de clients. Vous payez uniquement les ressources consommées (CPU, RAM, stockage, bande passante). Les principaux providers :</p>
+<ul>
+<li><strong>Microsoft Azure</strong> — intégration native Active Directory et Microsoft 365, choix privilégié pour les environnements Windows</li>
+<li><strong>Amazon Web Services (AWS)</strong> — catalogue de services le plus large, dominant sur le marché mondial</li>
+<li><strong>Google Cloud Platform (GCP)</strong> — fort en big data, machine learning et Kubernetes</li>
+<li><strong>OVHcloud</strong> — alternative française, datacenters en France, non soumis au Cloud Act</li>
+</ul>
+
+<h3>Avantages du cloud public</h3>
+<p>Pas d'investissement initial, scalabilité instantanée, haute disponibilité multi-zones, catalogue de services managés (bases de données, CDN, IoT). Idéal pour les charges de travail variables ou les projets à durée limitée.</p>
+
+<h3>Limites du cloud public</h3>
+<p>Coûts imprévisibles si la consommation n'est pas surveillée (factures surprises), performances variables en cas de saturation (noisy neighbor), dépendance à un fournisseur étranger, <a href="../niveau-3/cloud-act-risques-entreprise.html">risques liés au Cloud Act</a> pour les providers américains.</p>
+
+<h2>Cloud privé : isolation et contrôle</h2>
+
+<p>Le cloud privé déploie une infrastructure cloud dédiée à votre entreprise, soit dans un datacenter tiers (<a href="../niveau-2/hebergement-serveur-dedie.html">serveur dédié</a>), soit en interne. Les ressources ne sont pas partagées avec d'autres clients.</p>
+
+<h3>Avantages du cloud privé</h3>
+<ul>
+<li>Isolation physique complète de vos données</li>
+<li>Performances garanties et constantes</li>
+<li><a href="../niveau-3/souverainete-donnees-cloud.html">Souveraineté des données</a> maîtrisée</li>
+<li>Configuration sur mesure (OS, réseau, sécurité)</li>
+<li>Conformité réglementaire facilitée (HDS, RGPD, secteurs réglementés)</li>
+</ul>
+
+<h3>Limites du cloud privé</h3>
+<p>Coût fixe indépendant de la consommation, scalabilité limitée par le matériel provisionné, gestion de l'infrastructure requise (ou infogérance). Plus adapté aux charges de travail stables et prévisibles.</p>
+
+<h2>Cloud hybride : le meilleur des deux mondes</h2>
+
+<p>Le cloud hybride combine cloud public et privé avec une interconnexion réseau sécurisée. Cas d'usage typique : les données sensibles et les applications métier sur un cloud privé français, les services collaboratifs (<a href="../niveau-2/microsoft-365-entreprise.html">Microsoft 365</a>) et les charges variables sur le cloud public.</p>
+
+<p>La <a href="../niveau-3/virtualisation-serveurs.html">virtualisation des serveurs</a> facilite la portabilité des workloads entre les deux environnements. Les solutions de type VMware Cloud ou Azure Arc permettent une gestion unifiée.</p>
+
+<h2>Critères de choix pour une PME</h2>
+
+<ul>
+<li><strong>Budget limité, besoins standards</strong> — cloud public (<a href="../niveau-3/iaas-paas-saas-differences.html">SaaS ou IaaS</a>)</li>
+<li><strong>Données sensibles, secteur réglementé</strong> — cloud privé en <a href="../niveau-3/hebergement-donnees-france.html">datacenter français</a></li>
+<li><strong>Mix d'applications critiques et collaboratives</strong> — cloud hybride</li>
+<li><strong>Charge variable (e-commerce, saisonnier)</strong> — cloud public avec autoscaling</li>
+</ul>
+
+<p>Le <a href="../niveau-3/cout-migration-cloud.html">coût de la migration</a> varie selon le modèle choisi. Infranat accompagne les PME de Lyon, Paris et Marseille dans ce choix architectural et assure la <a href="../niveau-2/migration-cloud.html">migration</a> vers l'environnement cible.</p>
+
+<a href="https://infranat.fr" class="cta">Choisir votre architecture cloud</a>
+
+<div class="tags">
+<span class="tag">cloud privé</span>
+<span class="tag">cloud public</span>
+<span class="tag">cloud hybride</span>
+<span class="tag">Azure</span>
+<span class="tag">OVH</span>
+</div>
+
+<div class="nav-links">
+<a href="../niveau-1/cloud-entreprise.html">Cloud entreprise</a>
+<a href="../niveau-2/migration-cloud.html">Migration cloud</a>
+<a href="../niveau-3/souverainete-donnees-cloud.html">Souveraineté données</a>
+<a href="../niveau-3/iaas-paas-saas-differences.html">IaaS PaaS SaaS</a>
+</div>
+
+<footer>&copy; 2025 Infranat — Infogérance informatique pour PME — Lyon, Paris, Marseille</footer>
+</body>
+</html>
